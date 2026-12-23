@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.VibeGlass" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/vibe_accent</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">@color/vibe_accent_soft</item>
+        <item name="colorOnPrimaryContainer">@color/vibe_text</item>
+        <item name="colorSecondary">@color/vibe_accent_2</item>
+        <item name="colorOnSecondary">#062522</item>
+        <item name="colorTertiary">@color/vibe_gold</item>
+        <item name="colorSurface">@color/vibe_surface</item>
+        <item name="colorSurfaceVariant">@color/vibe_surface_2</item>
+        <item name="colorOnSurface">@color/vibe_text</item>
+        <item name="colorOnSurfaceVariant">@color/vibe_text_2</item>
+        <item name="colorOutline">@color/vibe_stroke</item>
+        <item name="colorError">@color/vibe_danger</item>
+        <item name="android:colorBackground">@color/vibe_bg</item>
+        <item name="android:statusBarColor">@color/vibe_bg</item>
+        <item name="android:navigationBarColor">@color/vibe_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/vibe_bg</item>
+        <item name="bottomNavigationStyle">@style/Widget.Vibe.BottomNav</item>
+        <item name="materialButtonStyle">@style/Widget.Vibe.Button</item>
+        <item name="materialCardViewStyle">@style/Widget.Vibe.Card</item>
+        <item name="materialAlertDialogTheme">@style/Theme.Vibe.Dialog</item>
+    </style>
+
+    <style name="Theme.VibeIOS" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/ios_accent</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#DCEBFF</item>
+        <item name="colorOnPrimaryContainer">#001C3A</item>
+        <item name="colorSecondary">#345B63</item>
+        <item name="colorSurface">@color/ios_card</item>
+        <item name="colorSurfaceVariant">#F2F2F7</item>
+        <item name="colorOnSurface">@color/ios_text</item>
+        <item name="colorOnSurfaceVariant">@color/ios_text_2</item>
+        <item name="colorOutline">#D9D9DE</item>
+        <item name="android:colorBackground">@color/ios_bg</item>
+        <item name="android:statusBarColor">@color/ios_bg</item>
+        <item name="android:navigationBarColor">@color/ios_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/ios_bg</item>
+        <item name="bottomNavigationStyle">@style/Widget.Vibe.BottomNav</item>
+        <item name="materialButtonStyle">@style/Widget.Vibe.Button</item>
+        <item name="materialCardViewStyle">@style/Widget.Vibe.Card</item>
+        <item name="materialAlertDialogTheme">@style/Theme.Vibe.Dialog</item>
+    </style>
+
+    <style name="Widget.Vibe.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@drawable/bg_glass_bar</item>
+        <item name="itemIconTint">@color/nav_tint</item>
+        <item name="itemTextColor">@color/nav_tint</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.Vibe.NavIndicator</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <style name="Widget.Vibe.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">#338B7CF6</item>
+    </style>
+
+    <style name="Widget.Vibe.Button" parent="Widget.Material3.Button">
+        <item name="cornerRadius">16dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+    </style>
+
+    <style name="Widget.Vibe.Button.Glass" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">16dp</item>
+        <item name="strokeColor">@color/vibe_stroke</item>
+        <item name="android:textColor">@color/vibe_text</item>
+    </style>
+
+    <style name="Widget.Vibe.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardBackgroundColor">@color/vibe_surface</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/vibe_stroke</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Theme.Vibe.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/vibe_surface_2</item>
+        <item name="colorPrimary">@color/vibe_accent</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+    </style>
+
+    <style name="Widget.Vibe.SearchView" parent="Widget.Material3.SearchView">
+        <item name="searchHintIcon">@drawable/ic_search</item>
+        <item name="iconTint">@color/vibe_text_3</item>
+    </style>
+
+    <style name="Text.Title" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textColor">@color/vibe_text</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Text.Sub" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/vibe_text_2</item>
+    </style>
+
+    <style name="Text.Section" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">@color/vibe_text</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

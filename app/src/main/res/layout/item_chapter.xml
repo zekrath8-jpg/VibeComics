@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="horizontal" android:gravity="center_vertical"
+    android:background="?attr/selectableItemBackground"
+    android:paddingStart="20dp" android:paddingEnd="20dp"
+    android:paddingTop="13dp" android:paddingBottom="13dp">
+
+    <LinearLayout
+        android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_weight="1" android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/chapterTitle"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/vibe_text" android:textSize="14sp"
+            android:maxLines="2" android:ellipsize="end" />
+
+        <TextView
+            android:id="@+id/chapterMeta"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textColor="@color/vibe_text_3" android:textSize="11sp" />
+    </LinearLayout>
+
+    <ImageView
+        android:layout_width="20dp" android:layout_height="20dp"
+        android:src="@drawable/ic_next"
+        android:importantForAccessibility="no"
+        android:alpha="0.5"
+        android:layout_marginStart="8dp" />
+</LinearLayout>

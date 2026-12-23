@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/action_bookmark" android:icon="@drawable/ic_bookmark" android:title="نشانک" app:showAsAction="ifRoom" />
+    <item android:id="@+id/action_translate" android:icon="@drawable/ic_translate" android:title="ترجمه" app:showAsAction="ifRoom" />
+    <item android:id="@+id/action_enhance" android:icon="@drawable/ic_enhance" android:title="کیفیت" app:showAsAction="ifRoom" />
+    <item android:id="@+id/action_mode" android:icon="@drawable/ic_single" android:title="حالت صفحه" app:showAsAction="ifRoom" />
+    <item android:id="@+id/action_more" android:icon="@drawable/ic_more" android:title="بیشتر" app:showAsAction="always" />
+    <item android:id="@+id/action_bookmarks" android:title="نشانک‌ها" app:showAsAction="never" />
+</menu>

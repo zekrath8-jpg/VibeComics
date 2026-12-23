@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="6dp">
+
+    <FrameLayout
+        android:layout_width="match_parent" android:layout_height="180dp">
+
+        <ImageView
+            android:id="@+id/cover"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:background="@drawable/bg_cover_placeholder"
+            android:contentDescription="@string/app_name" />
+
+        <View
+            android:id="@+id/treeBadge"
+            android:layout_width="26dp" android:layout_height="26dp"
+            android:layout_gravity="start|top"
+            android:layout_margin="6dp"
+            android:background="@drawable/bg_pill"
+            android:visibility="gone" />
+
+        <ImageView
+            android:id="@+id/treeIcon"
+            android:layout_width="16dp" android:layout_height="16dp"
+            android:layout_gravity="start|top"
+            android:layout_margin="11dp"
+            android:src="@drawable/ic_folder"
+            android:visibility="gone"
+            android:importantForAccessibility="no"
+            app:tint="#FFFFFFFF" />
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:orientation="vertical"
+            android:background="@drawable/bg_bottom_fade"
+            android:paddingStart="8dp" android:paddingEnd="8dp" android:paddingTop="16dp" android:paddingBottom="6dp">
+
+            <ProgressBar
+                android:id="@+id/progress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent" android:layout_height="4dp"
+                android:max="100"
+                android:progressDrawable="@drawable/bg_progress_fill"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/pageInfo"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="#CCFFFFFF" android:textSize="10sp"
+                android:visibility="gone" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:maxLines="2" android:ellipsize="end"
+        android:textColor="@color/vibe_text" android:textSize="13sp" />
+</LinearLayout>

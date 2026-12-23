@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vibe_bg">#0B0D14</color>
+    <color name="vibe_bg_elev">#12151F</color>
+    <color name="vibe_surface">#171B28</color>
+    <color name="vibe_surface_2">#1E2333</color>
+    <color name="vibe_stroke">#2A3045</color>
+    <color name="vibe_accent">#8B7CF6</color>
+    <color name="vibe_accent_2">#4FD1C5</color>
+    <color name="vibe_accent_soft">#26213F</color>
+    <color name="vibe_text">#F2F3F7</color>
+    <color name="vibe_text_2">#A6ADC8</color>
+    <color name="vibe_text_3">#6B7390</color>
+    <color name="vibe_danger">#F87171</color>
+    <color name="vibe_gold">#FBBF24</color>
+    <color name="vibe_scrim">#99000000</color>
+    <color name="ios_bg">#F2F2F7</color>
+    <color name="ios_card">#FFFFFF</color>
+    <color name="ios_text">#111114</color>
+    <color name="ios_text_2">#6B6B70</color>
+    <color name="ios_accent">#0A84FF</color>
+</resources>

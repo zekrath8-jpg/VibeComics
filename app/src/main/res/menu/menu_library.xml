@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/action_add_folder" android:icon="@drawable/ic_folder" android:title="پوشه" app:showAsAction="ifRoom" />
+    <item android:id="@+id/action_add_files" android:icon="@drawable/ic_plus" android:title="فایل" app:showAsAction="ifRoom" />
+    <item android:id="@+id/action_search" android:icon="@drawable/ic_search" android:title="جستجو" app:showAsAction="ifRoom" />
+</menu>
